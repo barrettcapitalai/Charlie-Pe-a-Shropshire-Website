@@ -1,0 +1,9 @@
+{
+  "name": "charlie-pea-shropshire-site",
+  "private": true,
+  "type": "module",
+  "description": "Charlie Pe'a-Shropshire NIL site — single-file front end + Netlify functions",
+  "dependencies": {
+    "@netlify/blobs": "^9.0.0"
+  }
+}
